@@ -19,7 +19,8 @@ Actualmente estoy aprendiendo y experimentando con:
 - FireBase & FireStore
 - Git & GitHub
 ## Stats
-![SanDamMty07's Streak](https://github-readme-streak-stats.herokuapp.com/?user=SanDamMty07&theme=default&hide_border=true)## Un poco más sobre mí
+![SanDamMty07's Streak](https://github-readme-streak-stats.herokuapp.com/?user=SanDamMty07&theme=default&hide_border=true)
+## Un poco más sobre mí
 
 - **Actualmente trabajando en:** Fortalecer mis conocimientos de programación y desarrollar proyectos para adquirir experiencia práctica.
 
