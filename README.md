@@ -2,8 +2,16 @@
 ### Software Developer in Progress
 
 Estudiante de tecnología interesado en la ingeniería de Software, el desarrollo de aplicaciones y la innovación tecnológica.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandammty07/sandammty07/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandammty07/sandammty07/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="Gráfico de contribuciones de GitHub de Pac-Man" src="https://raw.githubusercontent.com/sandammty07/sandammty07/pacman-output/pacman-contribution-graph.svg?game=pacman" width="100%">
+  </picture>
+</div>
 
 *Building ideas into meaningful Software*
+
 ## Sobre mí
 
 - Estudiante de bachillerato
