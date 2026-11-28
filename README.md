@@ -20,6 +20,7 @@ Actualmente estoy aprendiendo y experimentando con:
 - Git & GitHub
 ## Stats
 <div align="center">
+
 ![SanDamMty07's Streak](https://github-readme-streak-stats.herokuapp.com/?user=SanDamMty07&theme=default&hide_border=true)
 
 </div>## Un poco más sobre mí
