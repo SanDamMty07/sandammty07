@@ -1,16 +1,36 @@
-## Hi there 👋
+# ¡Hola! Soy Damián
+### Software Developer in Progress
 
-<!--
-**SanDamMty07/sandammty07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de tecnología interesado en la ingeniería de Software, el desarrollo de aplicaciones y la innovación tecnológica.
 
-Here are some ideas to get you started:
+*Building ideas into meaningful Software*
+## Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Estudiante de bachillerato
+- Enfocado en el desarrollo de software
+- Interesado en arquitectura de software e inteligencia artificial
+## Technologies I'm Exploring
+Actualmente estoy aprendiendo y experimentando con:
+
+- TypeScript
+- Angular
+- Python
+- HTML & SCSS
+- FireBase & FireStore
+- Git & GitHub
+## Stats
+![SanDamMty07's Streak](https://github-readme-streak-stats.herokuapp.com/?user=SanDamMty07&theme=default&hide_border=true)## Un poco más sobre mí
+
+- **Actualmente trabajando en:** Fortalecer mis conocimientos de programación y desarrollar proyectos para adquirir experiencia práctica.
+
+- **Actualmente aprendiendo:** Fundamentos de desarrollo de software, Angular, TypeScript y buenas prácticas de programación.
+
+- **Me interesa colaborar en:** Proyectos tecnológicos y de código abierto donde pueda aprender y aportar.
+
+- **Busco aprender más sobre:** Arquitectura de software, desarrollo backend, estructuras de datos y resolución de problemas.
+
+- **Puedes preguntarme sobre:** Mi experiencia como estudiante de tecnología, programación y proyectos de aprendizaje.
+
+- **Contacto:** [Mi perfil de GitHub](https://github.com/SanDamMty07).
+
+- **Dato curioso:** Me interesa entender cómo funcionan las tecnologías que utilizamos y cómo se pueden construir desde cero.
