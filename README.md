@@ -19,12 +19,8 @@ Actualmente estoy aprendiendo y experimentando con:
 - HTML & SCSS
 - FireBase & FireStore
 - Git & GitHub
-## Stats
-<div align="center">
 
-![SanDamMty07's Streak](https://github-readme-streak-stats.herokuapp.com/?user=SanDamMty07&theme=default&hide_border=true)
-
-</div>## Un poco más sobre mí
+## Un poco más sobre mí
 
 - **Actualmente trabajando en:** Fortalecer mis conocimientos de programación y desarrollar proyectos para adquirir experiencia práctica.
 
@@ -39,3 +35,10 @@ Actualmente estoy aprendiendo y experimentando con:
 - **Contacto:** [Mi perfil de GitHub](https://github.com/SanDamMty07).
 
 - **Dato curioso:** Me interesa entender cómo funcionan las tecnologías que utilizamos y cómo se pueden construir desde cero.
+
+## Stats
+<div align="center">
+
+![SanDamMty07's Streak](https://github-readme-streak-stats.herokuapp.com/?user=SanDamMty07&theme=default&hide_border=true)
+
+</div>
